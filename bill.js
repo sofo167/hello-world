@@ -1,0 +1,12 @@
+const billText = "87";
+const friends = 4;
+const wallet = 25;
+const bill = Number (billText);
+const leftover = bill % friends;
+const eachShare = (bill-leftover) /friends;
+console.log("bill:",bill);
+console.log("each friend pays (whole):",eachShare);
+const isEvenFriends= friends % 2 === 0;
+const canCoverAndPositiveBill = wallet >= bill && bill > 0;
+const invaLidNumber=Number ("ten");
+console.log('Number("ten"): ', invalidNumber);
